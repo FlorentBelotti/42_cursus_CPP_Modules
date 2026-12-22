@@ -131,9 +131,10 @@ cd Module_04/ex03 && make && ./AMateria
 ```
 
 <h3>Module 00</h3>
+<p><code>Module_00/</code> also has its own README describing the three exercises.</p>
 <ul>
     <li><code>megaphone</code>: Prints its arguments in uppercase.</li>
-    <li><code>Phonebook</code>: <code>Phonebook</code> and <code>Contact</code> classes, a phonebook of 8 contacts driven by the <code>ADD</code>, <code>SEARCH</code> and <code>EXIT</code> commands. The folder also has its own README describing the module.</li>
+    <li><code>Phonebook</code>: <code>Phonebook</code> and <code>Contact</code> classes, a phonebook of 8 contacts driven by the <code>ADD</code>, <code>SEARCH</code> and <code>EXIT</code> commands.</li>
     <li><code>Account</code>: <code>Account.cpp</code> rewritten from the provided header and log, with static members counting accounts, deposits and withdrawals.</li>
 </ul>
 
